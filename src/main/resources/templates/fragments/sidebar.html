@@ -6,11 +6,15 @@
 
     <nav class="sidebar-navigation">
 
+        <!------------------->
+        <!--  PUBLIC INFO  -->
+        <!------------------->
+
         <!-- GENERAL -->
         <div class="sidebar-group">
-            <h3 class="sidebar-heading">GENERAL</h3>
+            <h3 class="sidebar-heading">EXPLORE</h3>
 
-            <a th:href="@{/}" class="sidebar-link">
+            <a th:href="@{/dashboard}" class="sidebar-link">
                 <i data-lucide="layout-dashboard"></i>
                 <span>Dashboard</span>
             </a>
@@ -18,6 +22,11 @@
             <a th:href="@{/flights}" class="sidebar-link">
                 <i data-lucide="plane-takeoff"></i>
                 <span>Flights</span>
+            </a>
+
+            <a th:href="@{/airport-map}" class="sidebar-link">
+                <i data-lucide="map"></i>
+                <span>Airport Map</span>
             </a>
 
             <a th:href="@{/airports}" class="sidebar-link">
@@ -32,22 +41,52 @@
 
             <a th:href="@{/airplanes}" class="sidebar-link">
                 <i data-lucide="plane"></i>
-                <span>Airplanes</span>
+                <span>Aircraft</span>
+            </a>
+        </div>
+
+        <!-- PASSENGER SERVICES -->
+
+        <div class="sidebar-group">
+            <h3 class="sidebar-heading">PASSENGER SERVICES</h3>
+
+            <a th:href="@{/parking-transport}" class="sidebar-link">
+                <i data-lucide="car-front"></i>
+                <span>Parking & Transport</span>
+            </a>
+
+            <a th:href="@{/shops-restaurants}" class="sidebar-link">
+                <i data-lucide="store"></i>
+                <span>Shops & Restaurants</span>
+            </a>
+
+            <a th:href="@{/baggage-lost-and-found}" class="sidebar-link">
+                <i data-lucide="package-search"></i>
+                <span>Baggage & Lost and Found</span>
+            </a>
+
+            <a th:href="@{/travel-guide}" class="sidebar-link">
+                <i data-lucide="book-open"></i>
+                <span>Travel Guide / Transfers</span>
             </a>
         </div>
 
 
-        <!-- OPERATIONS -->
+        <!-------------------------->
+        <!--  FOR ADMINISTRATORS  -->
+        <!-------------------------->
+
+        <!-- PEOPLE -->
         <div class="sidebar-group">
-            <h3 class="sidebar-heading">OPERATIONS</h3>
+            <h3 class="sidebar-heading">PEOPLE</h3>
 
             <a th:href="@{/passengers}" class="sidebar-link">
-                <i data-lucide="users"></i>
+                <i data-lucide="user-round"></i>
                 <span>Passengers</span>
             </a>
 
-            <a th:href="@{/employees}" class="sidebar-link">
-                <i data-lucide="briefcase-business"></i>
+            <a th:href="@{/airport-employees}" class="sidebar-link">
+                <i data-lucide="user-round-cog"></i>
                 <span>Airport employees</span>
             </a>
 
@@ -56,14 +95,9 @@
                 <span>Flight crews</span>
             </a>
 
-            <a th:href="@{/baggage-claims}" class="sidebar-link">
-                <i data-lucide="luggage"></i>
-                <span>Baggage claims</span>
-            </a>
-
-            <a th:href="@{/check-in-counters}" class="sidebar-link">
-                <i data-lucide="clipboard-list"></i>
-                <span>Check-in counters</span>
+            <a th:href="@{/customers}" class="sidebar-link">
+                <i data-lucide="contact-round"></i>
+                <span>Customers</span>
             </a>
         </div>
 
@@ -82,6 +116,16 @@
                 <span>Terminals</span>
             </a>
 
+            <a th:href="@{/baggage-claims}" class="sidebar-link">
+                <i data-lucide="luggage"></i>
+                <span>Baggage claims</span>
+            </a>
+
+            <a th:href="@{/check-in-counters}" class="sidebar-link">
+                <i data-lucide="ticket-check"></i>
+                <span>Check-in counters</span>
+            </a>
+
             <a th:href="@{/runways}" class="sidebar-link">
                 <i data-lucide="plane-landing"></i>
                 <span>Runways</span>
@@ -89,13 +133,38 @@
         </div>
 
 
-        <!-- ADMINISTRATION -->
+        <!-- REFERENCES -->
         <div class="sidebar-group">
-            <h3 class="sidebar-heading">ADMINISTRATION</h3>
+            <h3 class="sidebar-heading">REFERENCES</h3>
+
+            <a th:href="@{/airport-employee-roles}" class="sidebar-link">
+                <i data-lucide="badge-check"></i>
+                <span>Airport employee roles</span>
+            </a>
+
+            <a th:href="@{/crew-roles}" class="sidebar-link">
+                <i data-lucide="user-round"></i>
+                <span>Flight crew roles</span>
+            </a>
+
+            <a th:href="@{/flight-statuses}" class="sidebar-link">
+                <i data-lucide="activity"></i>
+                <span>Flight statuses</span>
+            </a>
+
+            <a th:href="@{/pass-control-types}" class="sidebar-link">
+                <i data-lucide="shield-check"></i>
+                <span>Passport control types</span>
+            </a>
 
             <a th:href="@{/sexes}" class="sidebar-link">
-                <i data-lucide="settings"></i>
-                <span>Reference data</span>
+                <i data-lucide="users"></i>
+                <span>Sexes</span>
+            </a>
+
+            <a th:href="@{/types}" class="sidebar-link">
+                <i data-lucide="tags"></i>
+                <span>Flight & aircraft types</span>
             </a>
         </div>
 
